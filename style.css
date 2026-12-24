@@ -93,7 +93,9 @@ button {
 }
 
 .nav-links a:hover {
-    color: #fff;
+    /* color: #fff;
+     */
+     color: #0071e3;
 }
 
 .nav-icons {
@@ -719,8 +721,12 @@ button {
         box-sizing: border-box;
         overflow-x: hidden;
         padding: 20px;
+        
        
     
+    }
+    .nav-links a{
+        color: blue;
     }
 
     .nav-links.active{
