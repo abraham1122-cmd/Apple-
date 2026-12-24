@@ -3,12 +3,12 @@
 
 
 
-
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
+
 
 html {
     scroll-behavior: smooth;
@@ -18,11 +18,13 @@ body {
     font-family: Arial, Helvetica, sans-serif;
     color: #1d1d1f;
     background: white;
+    /* background-color: #f5f5f7; */
 }
 
 a {
-    text-decoration: none;
-    color: inherit;
+    /* text-decoration: none; */
+    /* color: inherit; */
+
 }
 
 button {
@@ -30,12 +32,13 @@ button {
 }
 
 
-
 .site-header {
     width: 100%;
     height: 48px;
     /* background: rgba(22, 22, 23, 0.96); */
-    background-color: white;
+    /* background-color: white;
+     */
+     background-color: #f5f5f7;
     position: sticky;
     top: 0;
     z-index: 1000;
@@ -44,7 +47,7 @@ button {
 
 .navbar {
     width: 100%;
-    max-width: 1080px;
+    max-width: 1020px;
     height: 48px;
    
     margin: auto;
@@ -53,14 +56,36 @@ button {
     display: flex;
     align-items: center;
     justify-content: space-between;
-    gap: 25px;
-    background-color: white;
+    gap: 15px;
+    /* background-color: white;
+     */
+     background-color: #f5f5f7;
 
     color: black;
     position: sticky;
     z-index: 1000;
     top: 0;
     left: 0;
+}
+
+
+.overview{
+   text-align: center;
+   top: 10px;
+  
+
+
+}
+.overview p{
+   
+    padding: 20px;
+    font-size: small;  
+}
+
+.overview p a {
+
+    color: blue;
+    text-decoration: none;
 }
 
 .apple-logo {
@@ -90,6 +115,7 @@ button {
     color: black;
     white-space: nowrap;
     transition: color 0.2s;
+    text-decoration: none;
 }
 
 .nav-links a:hover {
